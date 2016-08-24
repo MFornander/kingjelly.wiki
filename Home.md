@@ -10,6 +10,13 @@ Date:   Sun Jun 22 22:10:13 2014 -0700
     Fixing stricmp issue
 
 
+/boot/uboot/uEnv.txt:
+cape_enable=capemgr.enable_partno=BB-UART
+cape_disable=capemgr.disable_partno=BB-BONELT-HDMI,BB-BONELT-HDMIN
+
+
+
+
 DTS DIFF
 
 root@arm2:/opt/git/kingjelly/scripts# diff /tmp/59.dts /tmp/59.dts.old
